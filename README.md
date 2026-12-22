@@ -36,7 +36,7 @@ I have run pipelines for genomics, metabarcoding, shotgun metagenomics and metag
 
 I have been highly involved in the data science and AI community through Data Science Portugal (DSPT) and the World Data League, organising meetups, workshops, international conferences and international datathons.
 
-In the scientific community, I have helped organise three scientific conferences, as well as journal clubs, talks by invited speakers and other events.
+In the scientific community, I was part of a four-person team that organised three scientific conferences, and I was highly involved in every stage. I have also helped organise journal clubs, talks by invited speakers and other events.
 
 ## Why I build
 
