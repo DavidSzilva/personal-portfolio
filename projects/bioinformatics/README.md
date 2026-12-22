@@ -1,13 +1,16 @@
 # Bioinformatics projects
 
-I have run bioinformatics pipelines across four areas: genomics, metabarcoding, shotgun metagenomics and metagenome-assembled genomes (MAGs).
+I have run bioinformatics pipelines across four areas: genomics, metabarcoding, shotgun metagenomics and metagenome-assembled genomes (MAGs). The work focuses on host-associated microbiomes.
+
+- **Scale:** more than 50 host-associated samples, with multiple replicates per sample
+- **Environment:** Bash and R, on a high-performance computing (HPC) server
 
 > **Status:** the results are still unpublished, so this page describes the methods and tools only.
 
 | Area | What I have done | Main tools and databases |
 | --- | --- | --- |
 | **Genomics** | Read cleaning, mapping, variant calling, kinship analysis | BBMap, SAMtools, GATK, ANGSD, NGSrelate |
-| **Metabarcoding** | Read cleaning, ASV calling, taxonomic identification, alpha and beta diversity | DADA2, SILVA, phyloseq |
+| **Metabarcoding** (16S rRNA gene) | Read cleaning, ASV calling, taxonomic identification, alpha and beta diversity | DADA2, SILVA, phyloseq |
 | **Shotgun metagenomics** | Taxonomic identification, diversity analysis | Kraken2, Bracken |
 | **MAGs** | Genome assembly from metagenomes, diversity and functional analysis | metaSPAdes, anvi'o |
 
@@ -19,7 +22,7 @@ I have taken sequencing data from raw reads to population-level results: cleanin
 
 ## Metabarcoding
 
-I have processed amplicon data into amplicon sequence variants (ASVs), identified the taxa present, and compared diversity within samples (alpha) and between them (beta).
+I have processed 16S rRNA gene amplicon data into amplicon sequence variants (ASVs), identified the taxa present, and compared diversity within samples (alpha) and between them (beta).
 
 ## Shotgun metagenomics
 

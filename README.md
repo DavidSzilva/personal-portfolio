@@ -22,6 +22,7 @@ I'm equally comfortable in a lab, a boardroom, behind my laptop or at a communit
 | --- | --- |
 | **Science** | Life sciences, genomics, metagenomics, bioinformatics, scientific communication |
 | **Data** | Next-generation sequencing data, data analysis and visualisation, technical reporting |
+| **Computing** | Bash, R, high-performance computing (HPC) |
 | **Programmes and partnerships** | Programme management, multi-stakeholder partnerships, grant writing, sponsorships |
 | **Business** | International sales and strategic communications in pharmaceutical, medical and technical settings |
 
