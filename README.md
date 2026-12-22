@@ -57,6 +57,11 @@ I was awarded an **EMBO Short-Term Fellowship** to conduct lab research at the U
 
 I have run pipelines for genomics, metabarcoding, shotgun metagenomics and metagenome-assembled genomes. [See the methods and tools I have used](projects/bioinformatics/).
 
+### Publications
+
+- **Azevedo-Silva D.**, Rasmussen J.A., Carneiro M., Gilbert M.T.P., Azevedo H. (2021). *Feasibility of applying shotgun metagenomic analyses to grapevine leaf, rhizosphere and soil microbiome characterisation.* Australian Journal of Grape and Wine Research, 27(4), 519–526. [doi.org/10.1111/ajgw.12508](https://doi.org/10.1111/ajgw.12508) (first author)
+- Freitas S., Gazda M.A., Rebelo M.Â., …, **Azevedo-Silva D.**, …, Azevedo H. (2021). *Pervasive hybridization with local wild relatives in Western European grapevine varieties.* Science Advances, 7(47), eabi8584. [doi.org/10.1126/sciadv.abi8584](https://doi.org/10.1126/sciadv.abi8584) (co-author)
+
 ## Community
 
 I have been highly involved in data science, AI and scientific communities, organising meetups, workshops, international conferences and an international datathon:

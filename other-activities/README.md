@@ -18,6 +18,9 @@ Alongside my research and projects, I organise events, build communities and vol
 DSPT is the largest data science community in Portugal, with over 2,000 members in Porto, Aveiro, Lisbon, Coimbra and Braga. As a member of the leadership team, I helped set and carry out its strategy, covering sponsorships, community and city-level operations.
 
 - **Sponsorships and partnerships:** I was responsible for sponsor and partner relationships, raising €95k+ across conferences, meetups and other events, and establishing long-term institutional partnerships
+  - €70k for DSPT Day 2019
+  - €15k for DSPT Day 2020, which was fully virtual because of COVID-19
+  - €10k+ for meetups and other events
 - **Conferences:** planned and delivered DSPT Day 2019 (in person) and DSPT Day 2020 (virtual), both international. Read about [2019](https://azevedosilva-d.lovable.app/blog/dspt-day-2019-international-conferences) and [2020](https://azevedosilva-d.lovable.app/blog/dspt-day-2020-going-virtual)
 - **Meetups and workshops:** delivered 30+ meetups and 5 data science workshops
 - **Speakers:** selected, mentored and liaised with guest speakers

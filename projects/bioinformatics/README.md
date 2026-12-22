@@ -5,7 +5,7 @@ I have run bioinformatics pipelines across four areas: genomics, metabarcoding, 
 - **Scale:** more than 50 host-associated samples, with multiple replicates per sample
 - **Environment:** Bash and R, on a high-performance computing (HPC) server
 
-> **Status:** the results are still unpublished, so this page describes the methods and tools only.
+> **Status:** most of the results are still unpublished, so this page describes the methods and tools only. See my [publications](../../README.md#publications) for the work that is already public.
 
 | Area | What I have done | Main tools and databases |
 | --- | --- | --- |
