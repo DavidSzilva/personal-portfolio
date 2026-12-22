@@ -16,6 +16,13 @@ I'm equally comfortable in a lab, a boardroom, behind my laptop or at a communit
 | **My Memory Garden** | A digital health app for people living with Alzheimer's and their caregivers | [About](projects/health-tech/my-memory-garden/) · [View it live](https://my-memory-companion.lovable.app) |
 | **Mana** | A platform that celebrates cultures and languages, and looks at how inclusive AI models are | [About](projects/other/mana/) · [View it live](https://mana-project.lovable.app) |
 
+## Selected writing
+
+- [AI in Life Sciences: Can We Accelerate Discovery Without Leaving Science Behind?](https://azevedosilva-d.lovable.app/blog/ai-in-life-sciences-accelerate-discovery)
+- [Open Models, Local AI, and the Future of Digital Sovereignty](https://azevedosilva-d.lovable.app/blog/open-models-local-ai-and-the-future-of-digital-sovereignty)
+
+[Read more on my blog](https://azevedosilva-d.lovable.app/blog).
+
 ## What I bring
 
 | Area | Experience |
@@ -44,7 +51,7 @@ I'm equally comfortable in a lab, a boardroom, behind my laptop or at a communit
 
 ## Research
 
-My PhD applies next-generation sequencing, bioinformatics and data analysis to in-depth genomic and metagenomic studies of host-associated microbiomes: the communities of microorganisms that live in and on a host organism. The work is ongoing and not yet published.
+My PhD applies next-generation sequencing, bioinformatics and data analysis to in-depth genomic and metagenomic studies of host-associated microbiomes: the communities of microorganisms that live in and on a host organism. The work is ongoing, and most of it is not yet published.
 
 I was awarded an **EMBO Short-Term Fellowship** to conduct lab research at the University of Copenhagen.
 
@@ -54,7 +61,7 @@ I have run pipelines for genomics, metabarcoding, shotgun metagenomics and metag
 
 I have been highly involved in data science, AI and scientific communities, organising meetups, workshops, international conferences and an international datathon:
 
-- **Data Science Portugal (DSPT), 2019–2025:** Vice-President, City Team Lead and Sponsorship Coordinator in a community of over 2,000 members. I was responsible for sponsorships and partnerships, raising €95k+ across flagship events.
+- **Data Science Portugal (DSPT), 2019–2025:** Vice-President, City Team Lead and Sponsorship Coordinator in a community of over 2,000 members. I was responsible for sponsorships and partnerships, raising €95k+ across conferences, meetups and other events.
 - **World Data League, 2021:** Mentors and Jury Liaison, coordinating 45+ mentors and jury members.
 - **PlantAnim – Plant Science Community, 2023–2024:** Scientific Events Coordinator.
 
@@ -74,4 +81,5 @@ I'm passionate about science, tech and communities, and I spend my free time exp
 - [Other projects](projects/other/), including sustainability and social impact
 - [Other activities](other-activities/): events, communities, hackathons and volunteering
 - [Blog](https://azevedosilva-d.lovable.app/blog): my reflections on science, tech, AI, sustainability and other topics
-- [Personal website](personal-website/): past projects, blog and a board game about my career
+- [David's Quest](https://azevedosilva-d.lovable.app/davids-quest): a Monopoly-style board game based on my career path
+- [Personal website](personal-website/): past projects, blog and more
