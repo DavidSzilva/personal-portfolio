@@ -9,31 +9,42 @@ Alongside my research and projects, I organise events, build communities and vol
 - **45+** mentors and jury members coordinated for World Data League
 - **2nd place** at HackaCity Porto 2017, and a **finalist** project at Hack4Good 2018
 
-## Scientific communities and events
-
-### BioDIV
-
-- Coordinated the BioDIV Annual Meeting in 2021 (virtual) and 2022 (in person)
-- Coordinated seminar series and advanced workshops
-
-### PlantAnim – Plant Science Community
-
-- Organised scientific conferences, including the PlantAnim Kick-Off Meeting, and advanced workshops
-- Built partnerships between institutions
-- Managed the community's communications
-
 ## Data science and AI communities
 
 ### Data Science Portugal (DSPT)
 
-- Planned and delivered two international conferences: DSPT Day 2019 (in person) and DSPT Day 2020 (virtual)
-- Delivered 30+ meetups and 5 data science workshops
-- Built and managed sponsor and partner relationships, raising €95k+ across flagship events and establishing long-term institutional partnerships
+**Vice-President, City Team Lead and Sponsorship Coordinator** · Porto, Portugal · March 2019 – February 2025
+
+DSPT is the largest data science community in Portugal. As a member of the leadership team, I helped set and carry out its strategy, covering sponsorships, community and city-level operations.
+
+- **Sponsorships and partnerships:** I was responsible for sponsor and partner relationships, raising €95k+ across flagship events and establishing long-term institutional partnerships
+- **Conferences:** planned and delivered DSPT Day 2019 (in person) and DSPT Day 2020 (virtual), both international
+- **Meetups and workshops:** delivered 30+ meetups and 5 data science workshops
+- **Speakers:** selected, mentored and liaised with guest speakers
+- **Volunteers:** led onboarding, the Knowledge Handbook protocols, and the People & Culture guidelines for 20+ active volunteers
 
 ### World Data League
 
+**Mentors and Jury Liaison** · Remote, international · March 2021 – December 2021
+
+- Helped organise a three-month international datathon on sustainable cities, which used data science to tackle challenges faced by cities and governments around the world
 - Identified and engaged key opinion leaders in data science, machine learning and data engineering as mentors and jury members
-- Coordinated 45+ mentors and jury members for a three-month international datathon, across several editions
+- Coordinated 45+ mentors and jury members across the competition cycles
+- Prepared reports and coordinated stakeholder meetings with international partners
+
+## Scientific communities and events
+
+### BioDIV
+
+- Coordinated the BioDIV Annual Meeting in 2021 (virtual) and 2022 (in person), each in a team of four
+- Coordinated seminar series and advanced workshops
+
+### PlantAnim – Plant Science Community
+
+- Organised the PlantAnim Kick-Off Meeting and advanced workshops, in a team of six
+- Helped map the ecosystem of researchers and labs working on plant science in Portugal
+- Built partnerships between institutions
+- Managed the community's communications
 
 ## Hackathons
 
@@ -49,7 +60,7 @@ Alongside my research and projects, I organise events, build communities and vol
 | --- | --- | --- |
 | **2026** | Mentor young students in the Aprender Gulbenkian project | Amarante, Portugal |
 | **2026** | Run life enrichment activities for senior citizens, as part of the Casa da Integração project | Centro Social e Paroquial de Recarei, Portugal |
-| **2014–2015** | Ran psychomotor therapies and social activities for people living with Alzheimer's | France Alzheimer Vaucluse, France |
+| **2014–2015** | Promoted psychomotor and social activities for the life enrichment of people living with Alzheimer's | France Alzheimer Vaucluse, France |
 | **2012–2013** | Designed and taught informal and themed Portuguese classes for migrants | CLAI Viana do Castelo, Portugal |
 
 [Back to the main page](../README.md)

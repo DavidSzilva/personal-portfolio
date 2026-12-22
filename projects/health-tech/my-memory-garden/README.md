@@ -8,11 +8,11 @@ It is a tool to help senior citizens reconnect with themselves, their loved ones
 
 ## Why I built it
 
-This project is personal. In the past, I worked with people living with Alzheimer's and their families at France Alzheimer Vaucluse. Today I volunteer at Lar de Idosos de Recarei, a care home for older people in Portugal, where I spend time with senior citizens living with a range of health conditions.
+This project is personal. In the past, I worked with people living with Alzheimer's and their families at France Alzheimer Vaucluse. Today I volunteer at Centro Social e Paroquial de Recarei, in Portugal, where I spend time with senior citizens living with a range of health conditions.
 
 ![Illustration of a bright common room where older people, some in wheelchairs, listen to someone reading aloud from a book](images/volunteering.jpg)
 
-*An illustration of my volunteering at Lar de Idosos de Recarei.*
+*An illustration of my volunteering at Centro Social e Paroquial de Recarei.*
 
 I care deeply about them. They have given me so many happy moments, and this is one way of trying to give something back.
 

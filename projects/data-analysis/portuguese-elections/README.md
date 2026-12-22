@@ -34,6 +34,6 @@ I compiled datasets from multiple sources, then used Claude to analyse and visua
 
 ## Tools
 
-Claude, Lovable, Python (pandas), React and Recharts.
+Python, React and Recharts, with code written by Claude. Published with Lovable.
 
 [Back to data analysis projects](../README.md)
