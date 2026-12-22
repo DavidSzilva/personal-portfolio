@@ -16,6 +16,14 @@ Alzheimer's can make it hard to keep up with daily routines, medication and even
 - **Games:** gentle memory exercises
 - **Caregiver input:** caregivers set up the content and add their own observations
 
+## Screenshots
+
+These show the patient view, the simplified version that caregivers hand over to the person.
+
+| Today | Games |
+| --- | --- |
+| ![Today screen: a greeting with the date, five mood buttons, links to My life, Memories and Games, and a red Help button](images/today.png) | ![Games screen: four memory games called Who is this, Match the pair, Word recall and Sequence, and a red Help button](images/games.png) |
+
 ## My role
 
 I developed the concept and product vision: the needs of patients and caregivers, the main parts of the app and how people move through it.
