@@ -30,6 +30,8 @@ I'm equally comfortable in a lab, a boardroom, behind my laptop or at a communit
 
 My PhD applies next-generation sequencing, bioinformatics and data analysis to in-depth genomic and metagenomic studies of host-associated microbiomes: the communities of microorganisms that live in and on a host organism. The work is ongoing and not yet published.
 
+I was awarded an **EMBO Short-Term Fellowship** to conduct lab research at the University of Copenhagen.
+
 I have run pipelines for genomics, metabarcoding, shotgun metagenomics and metagenome-assembled genomes. [See the methods and tools I have used](projects/bioinformatics/).
 
 ## Community
