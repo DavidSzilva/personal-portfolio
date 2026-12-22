@@ -22,9 +22,25 @@ I'm equally comfortable in a lab, a boardroom, behind my laptop or at a communit
 | --- | --- |
 | **Science** | Life sciences, genomics, metagenomics, bioinformatics, scientific communication |
 | **Data** | Next-generation sequencing data, data analysis and visualisation, technical reporting |
-| **Computing** | Bash, R, high-performance computing (HPC) |
 | **Programmes and partnerships** | Programme management, multi-stakeholder partnerships, grant writing, sponsorships |
 | **Business** | International sales and strategic communications in pharmaceutical, medical and technical settings |
+
+### Tools and platforms
+
+| Area | Tools |
+| --- | --- |
+| **Bioinformatics and computing** | R, Bash, Linux, high-performance computing (HPC), Markdown |
+| **AI-assisted work** | Claude, ChatGPT, Perplexity, ResearchRabbit, Google Scholar Labs |
+| **Local AI** | LM Studio, llama.cpp |
+| **Project and knowledge management** | Trello, Jira, Notion, Obsidian, Zoho CRM |
+| **Office and communication** | Microsoft Office, Google Workspace, Slack, Discord, Zoom |
+| **Design** | Adobe Illustrator, website design |
+
+### Languages
+
+- **Portuguese:** native
+- **English:** proficient (C1)
+- **French:** intermediate (B1)
 
 ## Research
 
