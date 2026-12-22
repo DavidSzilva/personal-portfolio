@@ -15,7 +15,7 @@ Alongside my research and projects, I organise events, build communities and vol
 
 **Vice-President, City Team Lead and Sponsorship Coordinator** · Porto, Portugal · March 2019 – February 2025
 
-DSPT is the largest data science community in Portugal. As a member of the leadership team, I helped set and carry out its strategy, covering sponsorships, community and city-level operations.
+DSPT is the largest data science community in Portugal, with over 2,000 members in Porto, Aveiro, Lisbon, Coimbra and Braga. As a member of the leadership team, I helped set and carry out its strategy, covering sponsorships, community and city-level operations.
 
 - **Sponsorships and partnerships:** I was responsible for sponsor and partner relationships, raising €95k+ across flagship events and establishing long-term institutional partnerships
 - **Conferences:** planned and delivered DSPT Day 2019 (in person) and DSPT Day 2020 (virtual), both international
@@ -40,6 +40,8 @@ DSPT is the largest data science community in Portugal. As a member of the leade
 - Coordinated seminar series and advanced workshops
 
 ### PlantAnim – Plant Science Community
+
+**Scientific Events Coordinator** · March 2023 – February 2024
 
 - Organised the PlantAnim Kick-Off Meeting and advanced workshops, in a team of six
 - Helped map the ecosystem of researchers and labs working on plant science in Portugal

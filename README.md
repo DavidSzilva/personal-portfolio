@@ -52,12 +52,13 @@ I have run pipelines for genomics, metabarcoding, shotgun metagenomics and metag
 
 ## Community
 
-I have been highly involved in the data science and AI community, organising meetups, workshops, international conferences and an international datathon:
+I have been highly involved in data science, AI and scientific communities, organising meetups, workshops, international conferences and an international datathon:
 
-- **Data Science Portugal (DSPT), 2019–2025:** Vice-President, City Team Lead and Sponsorship Coordinator. I was responsible for sponsorships and partnerships, raising €95k+ across flagship events.
+- **Data Science Portugal (DSPT), 2019–2025:** Vice-President, City Team Lead and Sponsorship Coordinator in a community of over 2,000 members. I was responsible for sponsorships and partnerships, raising €95k+ across flagship events.
 - **World Data League, 2021:** Mentors and Jury Liaison, coordinating 45+ mentors and jury members.
+- **PlantAnim – Plant Science Community, 2023–2024:** Scientific Events Coordinator.
 
-In the scientific community, I was part of the small teams that organised three scientific conferences: the BioDIV Annual Meetings in 2021 and 2022, and the PlantAnim Kick-Off Meeting. I was highly involved in every stage. I have also helped organise journal clubs, talks by invited speakers and other events.
+I was also part of the small teams that organised three scientific conferences: the BioDIV Annual Meetings in 2021 and 2022, and the PlantAnim Kick-Off Meeting. I was highly involved in every stage. I have also helped organise journal clubs, talks by invited speakers and other events.
 
 [See my community work, hackathons and volunteering](other-activities/).
 
