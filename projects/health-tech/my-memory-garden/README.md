@@ -10,6 +10,10 @@ It is a tool to help senior citizens reconnect with themselves, their loved ones
 
 This project is personal. In the past, I worked with people living with Alzheimer's and their families at France Alzheimer Vaucluse. Today I volunteer at Lar de Idosos de Recarei, a care home for older people in Portugal, where I spend time with senior citizens living with a range of health conditions.
 
+![Illustration of a bright common room where older people, some in wheelchairs, listen to someone reading aloud from a book](images/volunteering.jpg)
+
+*An illustration of my volunteering at Lar de Idosos de Recarei.*
+
 I care deeply about them. They have given me so many happy moments, and this is one way of trying to give something back.
 
 Alzheimer's can make it hard to keep up with daily routines, medication and even familiar faces. Families and caregivers often hold useful information about the person, but it is scattered between them. I wanted to bring it together, and to design around the whole person rather than only their symptoms.
