@@ -2,31 +2,47 @@
 
 **Life sciences and bioinformatics researcher, building projects for science, tech, sustainability and social impact.**
 
-I'm a people-driven researcher with 6+ years of experience managing a PhD project across two institutions: CIBIO-InBIO at the University of Porto, and the Globe Institute at the University of Copenhagen. Alongside it, I have worked on several other scientific and technical projects, managing multi-stakeholder partnerships, writing grants and leading large-scale initiatives.
+[LinkedIn](https://www.linkedin.com/in/azevedosilva/) · [Personal website](https://azevedosilva-d.lovable.app)
+
+I'm a people-driven researcher with 6+ years of experience managing a PhD project across two institutions: CIBIO-InBIO at the University of Porto, and the Globe Institute at the University of Copenhagen. Alongside it, I have managed multi-stakeholder partnerships, written grants and led large-scale scientific and tech initiatives.
 
 I'm equally comfortable in a lab, a boardroom, behind my laptop or at a community event. I do my best work in intrapreneurial settings, where I can connect teams, knowledge and experience, and turn business needs into solutions and useful insights.
+
+## Featured projects
+
+| Project | What it is | Links |
+| --- | --- | --- |
+| **Portuguese Elections in Data, 1975–2025** | An interactive analysis of 50 years of parliamentary elections in Portugal, built from several public datasets | [About](projects/data-analysis/portuguese-elections/) · [View it live](https://azevedosilva-d.lovable.app/past-projects/portuguese-elections-data-analysis) |
+| **My Memory Garden** | A digital health app for people living with Alzheimer's and their caregivers | [About](projects/health-tech/my-memory-garden/) · [View it live](https://my-memory-companion.lovable.app) |
+| **Mana** | A platform that celebrates cultures and languages, and looks at how inclusive AI models are | [About](projects/other/mana/) · [View it live](https://mana-project.lovable.app) |
 
 ## What I bring
 
 | Area | Experience |
 | --- | --- |
-| **Science** | Life sciences, bioinformatics, scientific communication |
-| **Data** | Data analysis, technical reporting |
+| **Science** | Life sciences, genomics, metagenomics, bioinformatics, scientific communication |
+| **Data** | Next-generation sequencing data, data analysis and visualisation, technical reporting |
 | **Programmes and partnerships** | Programme management, multi-stakeholder partnerships, grant writing, sponsorships |
 | **Business** | International sales and strategic communications in pharmaceutical, medical and technical settings |
 
+## Research
+
+My PhD applies next-generation sequencing, bioinformatics and data analysis to in-depth genomic and metagenomic studies of host-associated microbiomes: the communities of microorganisms that live in and on a host organism. The work is ongoing and not yet published.
+
+## Community
+
+I have been highly involved in the data science and AI community through Data Science Portugal (DSPT) and the World Data League, organising meetups, workshops, international conferences and international datathons.
+
+In the scientific community, I have helped organise three scientific conferences, as well as journal clubs, talks by invited speakers and other events.
+
 ## Why I build
 
-I'm passionate about science, tech and communities, and I spend my free time exploring methodologies and technologies that can have a positive impact. This repository collects the projects that come out of that, and shows the range of topics I'm interested in.
+I'm passionate about science, tech and communities, and I spend my free time exploring methodologies and technologies that can have a positive impact. This repository brings those projects together. It describes each one and links to it; the code is not included here.
 
-## What's in this repository
+## Browse by topic
 
-| Folder | Contents |
-| --- | --- |
-| [`personal-website`](personal-website/) | My personal website |
-| [`projects/bioinformatics`](projects/bioinformatics/) | Bioinformatics projects |
-| [`projects/health-tech`](projects/health-tech/) | Health tech projects |
-| [`projects/data-analysis`](projects/data-analysis/) | Data analysis projects |
-| [`projects/other`](projects/other/) | Everything else, including sustainability and social impact |
-
-I'm adding projects over time, so some folders are still empty.
+- [Bioinformatics](projects/bioinformatics/) (coming later)
+- [Health tech](projects/health-tech/)
+- [Data analysis](projects/data-analysis/)
+- [Other projects](projects/other/), including sustainability and social impact
+- [Personal website](personal-website/)

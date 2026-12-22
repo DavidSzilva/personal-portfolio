@@ -1,5 +1,5 @@
 # Bioinformatics projects
 
-Projects will be listed here as they are added.
+Projects will be added here later.
 
 [Back to the main page](../../README.md)
