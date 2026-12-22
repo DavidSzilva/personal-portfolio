@@ -30,7 +30,7 @@ I'm equally comfortable in a lab, a boardroom, behind my laptop or at a communit
 | Area | Tools |
 | --- | --- |
 | **Bioinformatics and computing** | R, Bash, Linux, high-performance computing (HPC), Markdown |
-| **AI-assisted work** | Claude, ChatGPT, Perplexity, ResearchRabbit, Google Scholar Labs |
+| **AI-assisted work** | Claude, ChatGPT, Perplexity, ResearchRabbit, Google Scholar Labs, Lovable |
 | **Local AI** | LM Studio, llama.cpp |
 | **Project and knowledge management** | Trello, Jira, Notion, Obsidian, Zoho CRM |
 | **Office and communication** | Microsoft Office, Google Workspace, Slack, Discord, Zoom |
@@ -56,6 +56,8 @@ I have been highly involved in the data science and AI community through Data Sc
 
 In the scientific community, I was part of a four-person team that organised three scientific conferences, and I was highly involved in every stage. I have also helped organise journal clubs, talks by invited speakers and other events.
 
+[See my community work, hackathons and volunteering](other-activities/).
+
 ## Why I build
 
 I'm passionate about science, tech and communities, and I spend my free time exploring methodologies and technologies that can have a positive impact. This repository brings those projects together. It describes each one and links to it; the code is not included here.
@@ -66,4 +68,5 @@ I'm passionate about science, tech and communities, and I spend my free time exp
 - [Health tech](projects/health-tech/)
 - [Data analysis](projects/data-analysis/)
 - [Other projects](projects/other/), including sustainability and social impact
+- [Other activities](other-activities/): events, communities, hackathons and volunteering
 - [Personal website](personal-website/)
