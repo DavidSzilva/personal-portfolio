@@ -73,4 +73,5 @@ I'm passionate about science, tech and communities, and I spend my free time exp
 - [Data analysis](projects/data-analysis/)
 - [Other projects](projects/other/), including sustainability and social impact
 - [Other activities](other-activities/): events, communities, hackathons and volunteering
-- [Personal website](personal-website/)
+- [Blog](https://azevedosilva-d.lovable.app/blog): my reflections on science, tech, AI, sustainability and other topics
+- [Personal website](personal-website/): past projects, blog and a board game about my career
