@@ -29,6 +29,8 @@ I'm equally comfortable in a lab, a boardroom, behind my laptop or at a communit
 
 My PhD applies next-generation sequencing, bioinformatics and data analysis to in-depth genomic and metagenomic studies of host-associated microbiomes: the communities of microorganisms that live in and on a host organism. The work is ongoing and not yet published.
 
+I have run pipelines for genomics, metabarcoding, shotgun metagenomics and metagenome-assembled genomes. [See the methods and tools I have used](projects/bioinformatics/).
+
 ## Community
 
 I have been highly involved in the data science and AI community through Data Science Portugal (DSPT) and the World Data League, organising meetups, workshops, international conferences and international datathons.
@@ -41,7 +43,7 @@ I'm passionate about science, tech and communities, and I spend my free time exp
 
 ## Browse by topic
 
-- [Bioinformatics](projects/bioinformatics/) (coming later)
+- [Bioinformatics](projects/bioinformatics/): pipelines for genomics, metabarcoding, shotgun metagenomics and MAGs
 - [Health tech](projects/health-tech/)
 - [Data analysis](projects/data-analysis/)
 - [Other projects](projects/other/), including sustainability and social impact
