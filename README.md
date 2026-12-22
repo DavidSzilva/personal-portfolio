@@ -36,7 +36,7 @@ I'm equally comfortable in a lab, a boardroom, behind my laptop or at a communit
 
 | Area | Tools |
 | --- | --- |
-| **Bioinformatics and computing** | R, Bash, Linux, high-performance computing (HPC), Markdown |
+| **Bioinformatics and computing** | R, Bash, Linux, conda, Slurm, high-performance computing (HPC), Markdown |
 | **AI-assisted work** | Claude, ChatGPT, Perplexity, ResearchRabbit, Google Scholar Labs, Lovable |
 | **Local AI** | LM Studio, llama.cpp |
 | **Project and knowledge management** | Trello, Jira, Notion, Obsidian, Zoho CRM |
